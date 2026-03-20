@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where node:*)",
+      "Bash(node -e \"const fs=require\\(''fs''\\); const buf=fs.readFileSync\\(''C:/Users/mod82224/OneDrive - Viavi Solutions Inc/AMS/AI Agents/Claude/UI Style Guide.pdf''\\); console.log\\(''File size:'', buf.length, ''bytes''\\); const text=buf.toString\\(''utf8''\\); const matches=text.match\\(/[^\\\\x00-\\\\x08\\\\x0E-\\\\x1F\\\\x7F-\\\\x9F]{4,}/g\\); if\\(matches\\) console.log\\(matches.slice\\(0,100\\).join\\(''\\\\n''\\)\\);\")"
+    ]
+  }
+}
